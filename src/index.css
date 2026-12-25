@@ -85,10 +85,10 @@ body {
 
 .glass-panel-hover {
   transition:
-    border-color 0.32s var(--ease-agency),
-    box-shadow 0.32s var(--ease-agency),
-    transform 0.32s var(--ease-agency),
-    background 0.32s var(--ease-agency);
+    border-color 0.55s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.55s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.55s cubic-bezier(0.16, 1, 0.3, 1),
+    background 0.55s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .glass-panel-hover:hover {
