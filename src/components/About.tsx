@@ -122,7 +122,7 @@ export function About() {
                     ease: [0.22, 1, 0.36, 1],
                   }}
                 >
-                  <SpotlightCard className="group p-6 transition-transform duration-300 hover:-translate-y-1.5">
+                  <SpotlightCard className="group p-6 transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] hover:-translate-y-1.5">
                     <div className="flex items-start gap-4">
                       <div className="icon-tile flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-[#168BFF]/35 bg-[#168BFF]/12 text-[#52A9FF] shadow-[0_8px_24px_-12px_rgba(22,139,255,0.8)]">
                         <Icon className="h-5 w-5 transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-3" />
