@@ -65,7 +65,7 @@ export function Skills() {
                 }}
                 className={`min-w-0 ${colSpan}`}
               >
-                <SpotlightCard className="group h-full p-6 transition-transform duration-300 hover:-translate-y-1.5 sm:p-7">
+                <SpotlightCard className="group h-full p-6 transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] hover:-translate-y-1.5 sm:p-7">
                   <div className="flex h-full flex-col">
                     {/* Header */}
                     <div className="flex items-start justify-between gap-3">
