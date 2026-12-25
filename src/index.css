@@ -1,0 +1,277 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian-950: #02050b;
+  --color-obsidian-900: #070d18;
+  --color-obsidian-850: #0b1422;
+  --color-obsidian-800: #101c2d;
+  --color-accent: #087bff;
+  --color-accent-secondary: #168bff;
+  --color-muted: #a0aec0;
+
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Consistent obsidian dark system & motion tokens */
+:root {
+  color-scheme: dark;
+  --bg-primary: #02050b;
+  --bg-secondary: #070d18;
+  --bg-card: #0b1422;
+  --bg-elevated: #101c2d;
+  --accent-blue: #087bff;
+  --accent-blue-secondary: #168bff;
+  --text-primary: #ffffff;
+  --text-muted: #a0aec0;
+  --ease-agency: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  overflow-x: clip;
+  min-height: 100vh;
+}
+
+/* Sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #02050b;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(8, 123, 255, 0.32);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(22, 139, 255, 0.58);
+}
+
+/* Architectural subtle blueprint grid on obsidian */
+.bg-grid-blueprint {
+  background-image:
+    linear-gradient(to right, rgba(160, 174, 192, 0.038) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(160, 174, 192, 0.038) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.bg-dot-matrix {
+  background-image: radial-gradient(rgba(8, 123, 255, 0.16) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Obsidian card surface */
+.glass-panel {
+  background: linear-gradient(
+    145deg,
+    rgba(11, 20, 34, 0.88) 0%,
+    rgba(7, 13, 24, 0.84) 100%
+  );
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(160, 174, 192, 0.1);
+}
+
+.glass-panel-hover {
+  transition:
+    border-color 0.32s var(--ease-agency),
+    box-shadow 0.32s var(--ease-agency),
+    transform 0.32s var(--ease-agency),
+    background 0.32s var(--ease-agency);
+}
+
+.glass-panel-hover:hover {
+  border-color: rgba(8, 123, 255, 0.45);
+  box-shadow:
+    0 24px 60px -26px rgba(8, 123, 255, 0.32),
+    0 0 0 1px rgba(8, 123, 255, 0.12) inset;
+}
+
+/* Unified interactive tech badge hover */
+.tech-badge {
+  transition:
+    transform 0.25s var(--ease-agency),
+    border-color 0.25s var(--ease-agency),
+    background-color 0.25s var(--ease-agency),
+    color 0.25s var(--ease-agency),
+    box-shadow 0.25s var(--ease-agency);
+}
+
+.tech-badge:hover {
+  transform: translateY(-2px);
+  border-color: rgba(8, 123, 255, 0.65);
+  background-color: rgba(16, 28, 45, 0.95);
+  color: #ffffff;
+  box-shadow: 0 8px 24px -10px rgba(8, 123, 255, 0.7);
+}
+
+.tech-badge:hover svg {
+  transform: scale(1.12);
+  color: #4aa3ff;
+}
+
+/* Unified icon tile hover response */
+.icon-tile {
+  transition:
+    transform 0.3s var(--ease-agency),
+    border-color 0.3s var(--ease-agency),
+    background-color 0.3s var(--ease-agency),
+    box-shadow 0.3s var(--ease-agency);
+}
+
+.group:hover .icon-tile {
+  border-color: rgba(22, 139, 255, 0.7);
+  background-color: rgba(8, 123, 255, 0.18);
+  box-shadow: 0 12px 30px -10px rgba(8, 123, 255, 0.75);
+}
+
+/* Subtle CTA shimmer sweep on hover */
+.btn-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-shimmer::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  transform: translateX(-120%) skewX(-18deg);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.2),
+    transparent
+  );
+  transition: transform 0.65s var(--ease-agency);
+  pointer-events: none;
+}
+
+.btn-shimmer:hover::after {
+  transform: translateX(120%) skewX(-18deg);
+}
+
+/* Animated underline wipe for text & contact links */
+.link-underline {
+  position: relative;
+}
+
+.link-underline::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: -2px;
+  left: 0;
+  height: 1.5px;
+  transform: scaleX(0);
+  transform-origin: left;
+  background: linear-gradient(90deg, #087bff, #168bff);
+  transition: transform 0.28s var(--ease-agency);
+}
+
+.link-underline:hover::after,
+.link-underline:focus-visible::after {
+  transform: scaleX(1);
+}
+
+/* Unified social icon hover */
+.social-icon-btn {
+  transition:
+    transform 0.26s var(--ease-agency),
+    border-color 0.26s var(--ease-agency),
+    background-color 0.26s var(--ease-agency),
+    color 0.26s var(--ease-agency),
+    box-shadow 0.26s var(--ease-agency);
+}
+
+.social-icon-btn:hover {
+  transform: translateY(-2px);
+  border-color: rgba(22, 139, 255, 0.65);
+  background-color: #101c2d;
+  color: #ffffff;
+  box-shadow: 0 10px 26px -10px rgba(8, 123, 255, 0.78);
+}
+
+.social-icon-btn:hover svg {
+  transform: scale(1.1);
+}
+
+/* Disable spotlight overlay on touch-only devices */
+@media (hover: none), (pointer: coarse) {
+  .spotlight-layer {
+    display: none !important;
+  }
+}
+
+/* Focus outline for keyboard accessibility */
+:focus-visible {
+  outline: 2px solid #087bff;
+  outline-offset: 3px;
+}
+
+/* Subtle pulsing status ring */
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.85);
+    opacity: 0.75;
+  }
+  70%,
+  100% {
+    transform: scale(2.15);
+    opacity: 0;
+  }
+}
+
+.animate-pulse-ring {
+  animation: pulse-ring 2.2s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+}
+
+/* Slow ambient float */
+@keyframes float-slow {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-float-slow {
+  animation: float-slow 6s ease-in-out infinite;
+}
+
+.animate-float-slower {
+  animation: float-slow 8s ease-in-out infinite;
+  animation-delay: 1.5s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-pulse-ring,
+  .animate-float-slow,
+  .animate-float-slower {
+    animation: none;
+  }
+  .spotlight-layer,
+  .btn-shimmer::after {
+    display: none !important;
+  }
+  .tech-badge:hover,
+  .social-icon-btn:hover,
+  .glass-panel-hover:hover {
+    transform: none;
+  }
+}
