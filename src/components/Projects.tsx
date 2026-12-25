@@ -34,7 +34,7 @@ export function Projects() {
                   ease: [0.22, 1, 0.36, 1],
                 }}
               >
-                <SpotlightCard className="group relative rounded-3xl p-5 transition-transform duration-300 hover:-translate-y-1 sm:p-8 lg:p-10">
+                <SpotlightCard className="group relative rounded-3xl p-5 transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] hover:-translate-y-1 sm:p-8 lg:p-10">
                 {/* Top corner glow */}
                 <div
                   aria-hidden="true"
