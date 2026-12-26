@@ -11,53 +11,33 @@ export function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   useEffect(() => {
-    const handleScroll = () => {
+    const updateNavigation = () => {
       setScrolled(window.scrollY > 28);
-    };
-    handleScroll();
-    window.addEventListener('scroll', handleScroll, { passive: true });
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
 
-  useEffect(() => {
-    const sectionIds = NAV_ITEMS.map((item) => item.id);
-    const observers: IntersectionObserver[] = [];
+      const activationLine = 150;
+      let currentId = 'home';
 
-    const handleIntersect = (entries: IntersectionObserverEntry[]) => {
-      const visible = entries
-        .filter((entry) => entry.isIntersecting)
-        .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+      NAV_ITEMS.forEach(({ id }) => {
+        const section = document.getElementById(id);
+        if (section && section.getBoundingClientRect().top <= activationLine) {
+          currentId = id;
+        }
+      });
 
-      if (visible.length > 0 && visible[0].target.id) {
-        setActiveId(visible[0].target.id);
-      }
+      const atPageBottom =
+        window.innerHeight + window.scrollY >=
+        document.documentElement.scrollHeight - 80;
+
+      setActiveId(atPageBottom ? 'contact' : currentId);
     };
 
-    const observer = new IntersectionObserver(handleIntersect, {
-      rootMargin: '-25% 0px -55% 0px',
-      threshold: [0.1, 0.25, 0.5, 0.75],
-    });
-
-    sectionIds.forEach((id) => {
-      const el = document.getElementById(id);
-      if (el) observer.observe(el);
-    });
-
-    observers.push(observer);
-
-    const handleBottomScroll = () => {
-      const scrollBottom = window.innerHeight + window.scrollY;
-      if (scrollBottom >= document.documentElement.scrollHeight - 80) {
-        setActiveId('contact');
-      } else if (window.scrollY < 160) {
-        setActiveId('home');
-      }
-    };
-    window.addEventListener('scroll', handleBottomScroll, { passive: true });
+    updateNavigation();
+    window.addEventListener('scroll', updateNavigation, { passive: true });
+    window.addEventListener('resize', updateNavigation);
 
     return () => {
-      observers.forEach((obs) => obs.disconnect());
-      window.removeEventListener('scroll', handleBottomScroll);
+      window.removeEventListener('scroll', updateNavigation);
+      window.removeEventListener('resize', updateNavigation);
     };
   }, []);
 
@@ -71,12 +51,23 @@ export function Navbar() {
   }, [mobileOpen]);
 
   const handleNavClick = (id: string) => {
-    setMobileOpen(false);
     setActiveId(id);
-    const target = document.getElementById(id);
-    if (target) {
-      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
+    setMobileOpen(false);
+
+    requestAnimationFrame(() => {
+      const target = document.getElementById(id);
+      if (!target) return;
+
+      const header = document.querySelector('header');
+      const headerHeight = header?.getBoundingClientRect().height ?? 80;
+      const targetTop =
+        target.getBoundingClientRect().top + window.scrollY - headerHeight - 12;
+
+      window.scrollTo({
+        top: Math.max(0, targetTop),
+        behavior: 'smooth',
+      });
+    });
   };
 
   return (
@@ -185,7 +176,7 @@ export function Navbar() {
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
-            className="overflow-hidden border-t border-white/10 bg-[#02050B]/95 backdrop-blur-xl md:hidden"
+            className="relative z-[60] overflow-hidden border-t border-white/10 bg-[#02050B]/95 backdrop-blur-xl md:hidden"
           >
             <div className="mx-auto flex max-w-7xl flex-col gap-1 px-5 py-4">
               {NAV_ITEMS.map((item) => {
