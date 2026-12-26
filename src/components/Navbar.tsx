@@ -14,7 +14,7 @@ export function Navbar() {
     const updateNavigation = () => {
       setScrolled(window.scrollY > 28);
 
-      const activationLine = 150;
+      const activationLine = window.innerWidth < 768 ? 100 : 150;
       let currentId = 'home';
 
       NAV_ITEMS.forEach(({ id }) => {
@@ -58,10 +58,11 @@ export function Navbar() {
       const target = document.getElementById(id);
       if (!target) return;
 
-      const header = document.querySelector('header');
-      const headerHeight = header?.getBoundingClientRect().height ?? 80;
+      // Use the collapsed navbar height. Measuring the whole header here can
+      // include the mobile drawer's exit animation and stop the scroll too early.
+      const headerOffset = window.innerWidth < 768 ? 76 : 100;
       const targetTop =
-        target.getBoundingClientRect().top + window.scrollY - headerHeight - 12;
+        target.getBoundingClientRect().top + window.scrollY - headerOffset;
 
       window.scrollTo({
         top: Math.max(0, targetTop),
