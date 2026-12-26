@@ -46,42 +46,42 @@ export function About() {
             >
               <div className="flex items-center justify-between border-b border-white/10 bg-[#000000]/70 px-4 py-2.5">
                 <div className="flex items-center gap-2">
-                  <span className="h-2.5 w-2.5 rounded-full bg-[#00F5FF]/55" />
+                  <span className="h-2.5 w-2.5 rounded-full bg-[#D4A017]/55" />
                   <span className="h-2.5 w-2.5 rounded-full bg-white/15" />
                   <span className="h-2.5 w-2.5 rounded-full bg-white/15" />
                   <span className="ml-2 font-mono text-xs text-[#A0AEC0]">
                     developer_profile.php
                   </span>
                 </div>
-                <span className="font-mono text-[10px] tracking-widest text-[#00F5FF] uppercase">
+                <span className="font-mono text-[10px] tracking-widest text-[#D4A017] uppercase">
                   PHP 8.x
                 </span>
               </div>
               <pre className="overflow-x-auto p-5 font-mono text-xs leading-7 text-[#E2E8F0] sm:text-[13px]">
                 <code>
-                  <span className="text-[#00F5FF]">return</span> [
+                  <span className="text-[#D4A017]">return</span> [
                   {'\n'}
                   {'  '}
-                  <span className="text-[#00F5FF]">&apos;name&apos;</span>
+                  <span className="text-[#D4A017]">&apos;name&apos;</span>
                   {'       => '}
                   <span className="text-white">&apos;Modather Ahmed&apos;</span>,
                   {'\n'}
                   {'  '}
-                  <span className="text-[#00F5FF]">&apos;role&apos;</span>
+                  <span className="text-[#D4A017]">&apos;role&apos;</span>
                   {'       => '}
                   <span className="text-white">
                     &apos;Junior Backend Developer&apos;
                   </span>
                   ,{'\n'}
                   {'  '}
-                  <span className="text-[#00F5FF]">&apos;education&apos;</span>
+                  <span className="text-[#D4A017]">&apos;education&apos;</span>
                   {'  => '}
                   <span className="text-white">
                     &apos;Menoufia University · CS (Year 2)&apos;
                   </span>
                   ,{'\n'}
                   {'  '}
-                  <span className="text-[#00F5FF]">&apos;core_stack&apos;</span>
+                  <span className="text-[#D4A017]">&apos;core_stack&apos;</span>
                   {' => ['}
                   <span className="text-[#D1D5DB]">&apos;PHP&apos;</span>,{' '}
                   <span className="text-[#D1D5DB]">&apos;Laravel&apos;</span>,{' '}
@@ -89,14 +89,14 @@ export function About() {
                   <span className="text-[#D1D5DB]">&apos;Sanctum&apos;</span>],
                   {'\n'}
                   {'  '}
-                  <span className="text-[#00F5FF]">&apos;location&apos;</span>
+                  <span className="text-[#D4A017]">&apos;location&apos;</span>
                   {'   => '}
                   <span className="text-white">&apos;Menoufia, Egypt&apos;</span>,
                   {'\n'}
                   {'  '}
-                  <span className="text-[#00F5FF]">&apos;seeking&apos;</span>
+                  <span className="text-[#D4A017]">&apos;seeking&apos;</span>
                   {'    => '}
-                  <span className="text-[#00F5FF]">
+                  <span className="text-[#D4A017]">
                     &apos;Backend Internship / Junior Role&apos;
                   </span>
                   ,{'\n'}
@@ -124,7 +124,7 @@ export function About() {
                 >
                   <SpotlightCard className="group p-6 transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] hover:-translate-y-1.5">
                     <div className="flex items-start gap-4">
-                      <div className="icon-tile flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-[#00F5FF]/35 bg-[#00F5FF]/12 text-[#00F5FF] shadow-[0_8px_24px_-12px_rgba(0, 245, 255,0.8)]">
+                      <div className="icon-tile flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-[#D4A017]/35 bg-[#D4A017]/12 text-[#D4A017] shadow-[0_8px_24px_-12px_rgba(212, 160, 23,0.8)]">
                         <Icon className="h-5 w-5 transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-3" />
                       </div>
                       <div className="min-w-0 flex-1">
@@ -132,11 +132,11 @@ export function About() {
                           <h3 className="font-display text-lg font-semibold text-white">
                             {card.title}
                           </h3>
-                          <span className="font-mono text-[11px] text-[#00F5FF]/80">
+                          <span className="font-mono text-[11px] text-[#D4A017]/80">
                             0{index + 1}
                           </span>
                         </div>
-                        <p className="mt-1 font-mono text-xs text-[#00F5FF]">
+                        <p className="mt-1 font-mono text-xs text-[#D4A017]">
                           {card.subtitle}
                         </p>
                         <p className="mt-3 text-sm leading-relaxed text-[#A0AEC0]">
