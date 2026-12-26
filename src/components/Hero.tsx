@@ -42,7 +42,7 @@ export function Hero() {
       {/* Subtle hero radial spotlight */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute top-1/2 left-1/2 h-[680px] w-[1080px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#00F5FF]/10 blur-[140px]"
+        className="pointer-events-none absolute top-1/2 left-1/2 h-[680px] w-[1080px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#D4A017]/10 blur-[140px]"
       />
 
       <div className="relative mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10">
@@ -55,11 +55,11 @@ export function Hero() {
               initial="hidden"
               animate="visible"
               custom={0.05}
-              className="mb-7 inline-flex items-center gap-3 rounded-full border border-[#00F5FF]/35 bg-[#0B1114]/85 px-4 py-2 backdrop-blur-md shadow-[0_8px_28px_-14px_rgba(0, 245, 255,0.65)]"
+              className="mb-7 inline-flex items-center gap-3 rounded-full border border-[#D4A017]/35 bg-[#101010]/85 px-4 py-2 backdrop-blur-md shadow-[0_8px_28px_-14px_rgba(212, 160, 23,0.65)]"
             >
               <span className="relative flex h-2.5 w-2.5">
-                <span className="animate-pulse-ring absolute inline-flex h-full w-full rounded-full bg-[#00F5FF]" />
-                <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-[#3DA3FF]" />
+                <span className="animate-pulse-ring absolute inline-flex h-full w-full rounded-full bg-[#D4A017]" />
+                <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-[#D4A017]" />
               </span>
               <span className="font-mono text-xs font-medium tracking-wide text-[#E2E8F0]">
                 {PROFILE.status}
@@ -72,9 +72,9 @@ export function Hero() {
               initial="hidden"
               animate="visible"
               custom={0.14}
-              className="mb-3 flex items-center gap-3 font-mono text-xs font-semibold tracking-[0.28em] text-[#00F5FF] uppercase sm:text-sm"
+              className="mb-3 flex items-center gap-3 font-mono text-xs font-semibold tracking-[0.28em] text-[#D4A017] uppercase sm:text-sm"
             >
-              <span className="h-px w-8 bg-[#00F5FF]" aria-hidden="true" />
+              <span className="h-px w-8 bg-[#D4A017]" aria-hidden="true" />
               {PROFILE.intro}
             </motion.p>
 
@@ -103,7 +103,7 @@ export function Hero() {
                     delay: 0.34,
                     ease: [0.22, 1, 0.36, 1],
                   }}
-                  className="block bg-gradient-to-r from-white via-[#CFE6FF] to-[#00F5FF] bg-clip-text text-transparent"
+                  className="block bg-gradient-to-r from-white via-[#F5E7C0] to-[#D4A017] bg-clip-text text-transparent"
                 >
                   {PROFILE.lastName}
                 </motion.span>
@@ -121,9 +121,9 @@ export function Hero() {
               <span className="font-display text-xl font-semibold text-white sm:text-2xl">
                 {PROFILE.title}
               </span>
-              <span className="hidden h-1.5 w-1.5 rounded-full bg-[#00F5FF] sm:inline-block" />
+              <span className="hidden h-1.5 w-1.5 rounded-full bg-[#D4A017] sm:inline-block" />
               <span className="inline-flex items-center gap-1.5 font-mono text-xs text-[#A0AEC0] sm:text-sm">
-                <MapPin className="h-3.5 w-3.5 text-[#00F5FF]" />
+                <MapPin className="h-3.5 w-3.5 text-[#D4A017]" />
                 {PROFILE.location}
               </span>
             </motion.div>
@@ -154,7 +154,7 @@ export function Hero() {
                     e.preventDefault();
                     scrollToSection('projects');
                   }}
-                  className="btn-shimmer group inline-flex items-center gap-2.5 rounded-full bg-[#00F5FF] px-7 py-3.5 text-sm font-semibold text-white shadow-[0_14px_34px_-12px_rgba(0, 245, 255,0.85)] transition-all duration-300 hover:bg-[#00F5FF] hover:shadow-[0_18px_40px_-10px_rgba(0, 245, 255,0.95)]"
+                  className="btn-shimmer group inline-flex items-center gap-2.5 rounded-full bg-[#D4A017] px-7 py-3.5 text-sm font-semibold text-white shadow-[0_14px_34px_-12px_rgba(212, 160, 23,0.85)] transition-all duration-300 hover:bg-[#D4A017] hover:shadow-[0_18px_40px_-10px_rgba(212, 160, 23,0.95)]"
                 >
                   Explore My Work
                   <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -165,9 +165,9 @@ export function Hero() {
                 <a
                   href="/Modather_Ahmed_CV.pdf"
                   download="Modather_Ahmed_CV.pdf"
-                  className="group inline-flex items-center gap-2.5 rounded-full border border-[#00F5FF]/40 bg-[#00F5FF]/10 px-7 py-3.5 text-sm font-semibold text-[#DCEEFF] backdrop-blur-md transition-all duration-300 hover:border-[#00F5FF]/75 hover:bg-[#00F5FF]/20 hover:text-white hover:shadow-[0_14px_32px_-16px_rgba(0, 245, 255,0.85)]"
+                  className="group inline-flex items-center gap-2.5 rounded-full border border-[#D4A017]/40 bg-[#D4A017]/10 px-7 py-3.5 text-sm font-semibold text-[#F5E7C0] backdrop-blur-md transition-all duration-300 hover:border-[#D4A017]/75 hover:bg-[#D4A017]/20 hover:text-white hover:shadow-[0_14px_32px_-16px_rgba(212, 160, 23,0.85)]"
                 >
-                  <Download className="h-4 w-4 text-[#00F5FF] transition-transform duration-300 group-hover:translate-y-0.5" />
+                  <Download className="h-4 w-4 text-[#D4A017] transition-transform duration-300 group-hover:translate-y-0.5" />
                   Download CV
                 </a>
               </Magnetic>
@@ -179,9 +179,9 @@ export function Hero() {
                     e.preventDefault();
                     scrollToSection('contact');
                   }}
-                  className="group inline-flex items-center gap-2.5 rounded-full border border-white/18 bg-[#0B1114]/75 px-7 py-3.5 text-sm font-semibold text-white backdrop-blur-md transition-all duration-300 hover:border-[#00F5FF]/65 hover:bg-[#00F5FF]/15 hover:shadow-[0_14px_32px_-16px_rgba(0, 245, 255,0.85)]"
+                  className="group inline-flex items-center gap-2.5 rounded-full border border-white/18 bg-[#101010]/75 px-7 py-3.5 text-sm font-semibold text-white backdrop-blur-md transition-all duration-300 hover:border-[#D4A017]/65 hover:bg-[#D4A017]/15 hover:shadow-[0_14px_32px_-16px_rgba(212, 160, 23,0.85)]"
                 >
-                  <Mail className="h-4 w-4 text-[#00F5FF] transition-transform duration-300 group-hover:scale-110" />
+                  <Mail className="h-4 w-4 text-[#D4A017] transition-transform duration-300 group-hover:scale-110" />
                   Contact Me
                 </a>
               </Magnetic>
@@ -191,7 +191,7 @@ export function Hero() {
                   href={PROFILE.githubUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group inline-flex items-center gap-2 rounded-full border border-white/12 bg-transparent px-5 py-3.5 text-sm font-medium text-[#A0AEC0] transition-all duration-300 hover:border-[#00F5FF]/50 hover:bg-[#00F5FF]/10 hover:text-white"
+                  className="group inline-flex items-center gap-2 rounded-full border border-white/12 bg-transparent px-5 py-3.5 text-sm font-medium text-[#A0AEC0] transition-all duration-300 hover:border-[#D4A017]/50 hover:bg-[#D4A017]/10 hover:text-white"
                 >
                   <Github className="h-4 w-4 transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-6" />
                   GitHub
@@ -217,7 +217,7 @@ export function Hero() {
                   key={item}
                   className="flex cursor-default items-center gap-2 transition-colors duration-250 hover:text-white"
                 >
-                  <span className="h-1.5 w-1.5 rounded-full bg-[#00F5FF]" />
+                  <span className="h-1.5 w-1.5 rounded-full bg-[#D4A017]" />
                   {item}
                 </span>
               ))}
@@ -239,13 +239,13 @@ export function Hero() {
               {/* Soft electric blue aura behind frame */}
               <div
                 aria-hidden="true"
-                className="absolute -inset-6 rounded-[2.75rem] bg-gradient-to-tr from-[#00F5FF]/35 via-[#00F5FF]/10 to-transparent blur-2xl transition-all duration-500 group-hover/portrait:from-[#00F5FF]/50 group-hover/portrait:via-[#00F5FF]/20"
+                className="absolute -inset-6 rounded-[2.75rem] bg-gradient-to-tr from-[#D4A017]/35 via-[#D4A017]/10 to-transparent blur-2xl transition-all duration-500 group-hover/portrait:from-[#D4A017]/50 group-hover/portrait:via-[#D4A017]/20"
               />
 
               {/* Tilted architectural wireframe offset plate */}
               <div
                 aria-hidden="true"
-                className="absolute -inset-3 rounded-[2.25rem] border border-[#00F5FF]/25 bg-gradient-to-br from-[#00F5FF]/10 via-transparent to-[#0B1114]/40 rotate-[2.5deg] transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover/portrait:rotate-[4deg] group-hover/portrait:scale-[1.015] group-hover/portrait:border-[#00F5FF]/50"
+                className="absolute -inset-3 rounded-[2.25rem] border border-[#D4A017]/25 bg-gradient-to-br from-[#D4A017]/10 via-transparent to-[#101010]/40 rotate-[2.5deg] transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover/portrait:rotate-[4deg] group-hover/portrait:scale-[1.015] group-hover/portrait:border-[#D4A017]/50"
               />
 
               {/* Dot-matrix corner accent */}
@@ -257,24 +257,24 @@ export function Hero() {
               {/* Main portrait frame */}
               <div
                 data-interactive="true"
-                className="relative overflow-hidden rounded-[2rem] border border-[#00F5FF]/40 bg-[#0B1114] p-2.5 shadow-[0_30px_80px_-24px_rgba(0,0,0,0.75),0_0_50px_-20px_rgba(0, 245, 255,0.55)] transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover/portrait:border-[#00F5FF]/75 group-hover/portrait:shadow-[0_34px_90px_-24px_rgba(0,0,0,0.8),0_0_70px_-18px_rgba(0, 245, 255,0.8)]"
+                className="relative overflow-hidden rounded-[2rem] border border-[#D4A017]/40 bg-[#101010] p-2.5 shadow-[0_30px_80px_-24px_rgba(0,0,0,0.75),0_0_50px_-20px_rgba(212, 160, 23,0.55)] transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover/portrait:border-[#D4A017]/75 group-hover/portrait:shadow-[0_34px_90px_-24px_rgba(0,0,0,0.8),0_0_70px_-18px_rgba(212, 160, 23,0.8)]"
               >
                 {/* Architectural corner markers */}
                 <span
                   aria-hidden="true"
-                  className="pointer-events-none absolute top-4 left-4 z-20 h-4 w-4 border-t-2 border-l-2 border-[#00F5FF]/80 transition-all duration-300 group-hover/portrait:h-5 group-hover/portrait:w-5 group-hover/portrait:border-[#00F5FF]"
+                  className="pointer-events-none absolute top-4 left-4 z-20 h-4 w-4 border-t-2 border-l-2 border-[#D4A017]/80 transition-all duration-300 group-hover/portrait:h-5 group-hover/portrait:w-5 group-hover/portrait:border-[#D4A017]"
                 />
                 <span
                   aria-hidden="true"
-                  className="pointer-events-none absolute top-4 right-4 z-20 h-4 w-4 border-t-2 border-r-2 border-[#00F5FF]/80 transition-all duration-300 group-hover/portrait:h-5 group-hover/portrait:w-5 group-hover/portrait:border-[#00F5FF]"
+                  className="pointer-events-none absolute top-4 right-4 z-20 h-4 w-4 border-t-2 border-r-2 border-[#D4A017]/80 transition-all duration-300 group-hover/portrait:h-5 group-hover/portrait:w-5 group-hover/portrait:border-[#D4A017]"
                 />
                 <span
                   aria-hidden="true"
-                  className="pointer-events-none absolute bottom-4 left-4 z-20 h-4 w-4 border-b-2 border-l-2 border-[#00F5FF]/80 transition-all duration-300 group-hover/portrait:h-5 group-hover/portrait:w-5 group-hover/portrait:border-[#00F5FF]"
+                  className="pointer-events-none absolute bottom-4 left-4 z-20 h-4 w-4 border-b-2 border-l-2 border-[#D4A017]/80 transition-all duration-300 group-hover/portrait:h-5 group-hover/portrait:w-5 group-hover/portrait:border-[#D4A017]"
                 />
                 <span
                   aria-hidden="true"
-                  className="pointer-events-none absolute right-4 bottom-4 z-20 h-4 w-4 border-r-2 border-b-2 border-[#00F5FF]/80 transition-all duration-300 group-hover/portrait:h-5 group-hover/portrait:w-5 group-hover/portrait:border-[#00F5FF]"
+                  className="pointer-events-none absolute right-4 bottom-4 z-20 h-4 w-4 border-r-2 border-b-2 border-[#D4A017]/80 transition-all duration-300 group-hover/portrait:h-5 group-hover/portrait:w-5 group-hover/portrait:border-[#D4A017]"
                 />
 
                 {/* Authentic portrait container — zero face edits or heavy filters */}
@@ -295,7 +295,7 @@ export function Hero() {
                   {/* Subtle studio edge vignette to harmonize bright backdrop with obsidian frame */}
                   <div
                     aria-hidden="true"
-                    className="pointer-events-none absolute inset-0 rounded-[1.5rem] shadow-[inset_0_0_60px_rgba(2,5,11,0.3)]"
+                    className="pointer-events-none absolute inset-0 rounded-[1.5rem] shadow-[inset_0_0_60px_rgba(0, 0, 0,0.3)]"
                   />
 
                   {/* Delicate top obsidian ambient wash */}
@@ -320,8 +320,8 @@ export function Hero() {
                         Menoufia University · CS
                       </p>
                     </div>
-                    <span className="inline-flex items-center gap-1.5 rounded-full border border-[#00F5FF]/40 bg-[#00F5FF]/15 px-2.5 py-1 font-mono text-[10px] font-medium text-[#00F5FF]">
-                      <span className="h-1.5 w-1.5 rounded-full bg-[#00F5FF]" />
+                    <span className="inline-flex items-center gap-1.5 rounded-full border border-[#D4A017]/40 bg-[#D4A017]/15 px-2.5 py-1 font-mono text-[10px] font-medium text-[#D4A017]">
+                      <span className="h-1.5 w-1.5 rounded-full bg-[#D4A017]" />
                       PHP / Laravel
                     </span>
                   </div>
@@ -333,9 +333,9 @@ export function Hero() {
                 initial={{ opacity: 0, x: 18, y: -10 }}
                 animate={{ opacity: 1, x: 0, y: 0 }}
                 transition={{ duration: 0.7, delay: 0.72, ease: [0.22, 1, 0.36, 1] }}
-                className="animate-float-slow absolute -top-6 -right-5 z-30 hidden items-center gap-2.5 rounded-2xl border border-[#00F5FF]/40 bg-[#000000]/92 px-3.5 py-2.5 backdrop-blur-xl shadow-[0_18px_40px_-14px_rgba(0,0,0,0.8),0_0_24px_-12px_rgba(0, 245, 255,0.65)] transition-all duration-300 hover:scale-105 hover:border-[#00F5FF]/80 group-hover/portrait:-translate-y-1 sm:flex"
+                className="animate-float-slow absolute -top-6 -right-5 z-30 hidden items-center gap-2.5 rounded-2xl border border-[#D4A017]/40 bg-[#000000]/92 px-3.5 py-2.5 backdrop-blur-xl shadow-[0_18px_40px_-14px_rgba(0,0,0,0.8),0_0_24px_-12px_rgba(212, 160, 23,0.65)] transition-all duration-300 hover:scale-105 hover:border-[#D4A017]/80 group-hover/portrait:-translate-y-1 sm:flex"
               >
-                <span className="flex h-8 w-8 items-center justify-center rounded-xl border border-[#00F5FF]/40 bg-[#00F5FF]/18 text-[#00F5FF]">
+                <span className="flex h-8 w-8 items-center justify-center rounded-xl border border-[#D4A017]/40 bg-[#D4A017]/18 text-[#D4A017]">
                   <Server className="h-4 w-4" />
                 </span>
                 <div>
@@ -353,9 +353,9 @@ export function Hero() {
                 initial={{ opacity: 0, x: -18, y: 10 }}
                 animate={{ opacity: 1, x: 0, y: 0 }}
                 transition={{ duration: 0.7, delay: 0.84, ease: [0.22, 1, 0.36, 1] }}
-                className="animate-float-slower absolute bottom-28 -left-9 z-30 hidden items-center gap-2.5 rounded-2xl border border-[#00F5FF]/40 bg-[#000000]/92 px-3.5 py-2.5 backdrop-blur-xl shadow-[0_18px_40px_-14px_rgba(0,0,0,0.8),0_0_24px_-12px_rgba(0, 245, 255,0.65)] transition-all duration-300 hover:scale-105 hover:border-[#00F5FF]/80 group-hover/portrait:-translate-x-1 sm:flex"
+                className="animate-float-slower absolute bottom-28 -left-9 z-30 hidden items-center gap-2.5 rounded-2xl border border-[#D4A017]/40 bg-[#000000]/92 px-3.5 py-2.5 backdrop-blur-xl shadow-[0_18px_40px_-14px_rgba(0,0,0,0.8),0_0_24px_-12px_rgba(212, 160, 23,0.65)] transition-all duration-300 hover:scale-105 hover:border-[#D4A017]/80 group-hover/portrait:-translate-x-1 sm:flex"
               >
-                <span className="flex h-8 w-8 items-center justify-center rounded-xl border border-[#00F5FF]/40 bg-[#00F5FF]/18 text-[#00F5FF]">
+                <span className="flex h-8 w-8 items-center justify-center rounded-xl border border-[#D4A017]/40 bg-[#D4A017]/18 text-[#D4A017]">
                   <Terminal className="h-4 w-4" />
                 </span>
                 <div>
@@ -388,9 +388,9 @@ export function Hero() {
             <motion.span
               animate={{ y: [0, 5, 0] }}
               transition={{ duration: 1.8, repeat: Infinity, ease: 'easeInOut' }}
-              className="flex h-9 w-6 items-center justify-center rounded-full border border-white/20 bg-[#0B1114]/60 transition-colors group-hover:border-[#00F5FF]/60"
+              className="flex h-9 w-6 items-center justify-center rounded-full border border-white/20 bg-[#101010]/60 transition-colors group-hover:border-[#D4A017]/60"
             >
-              <ArrowDown className="h-3.5 w-3.5 text-[#00F5FF]" />
+              <ArrowDown className="h-3.5 w-3.5 text-[#D4A017]" />
             </motion.span>
           </button>
         </motion.div>
