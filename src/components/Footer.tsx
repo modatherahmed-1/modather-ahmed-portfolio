@@ -11,7 +11,7 @@ export function Footer() {
   };
 
   return (
-    <footer className="relative z-10 border-t border-white/[0.08] bg-[#070D18]/85 py-10 backdrop-blur-md">
+    <footer className="relative z-10 border-t border-white/[0.08] bg-[#080B0D]/85 py-10 backdrop-blur-md">
       <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-5 sm:flex-row sm:px-8 lg:px-10">
         <div className="flex flex-col items-center gap-2 sm:items-start">
           <BrandMark />
@@ -25,7 +25,7 @@ export function Footer() {
             <a
               href={`mailto:${PROFILE.email}`}
               aria-label="Email Modather Ahmed"
-              className="social-icon-btn inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/12 bg-[#0B1422]/80 text-[#A0AEC0]"
+              className="social-icon-btn inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/12 bg-[#0B1114]/80 text-[#A0AEC0]"
             >
               <Mail className="h-4 w-4 transition-transform duration-200" />
             </a>
@@ -36,7 +36,7 @@ export function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub profile"
-              className="social-icon-btn inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/12 bg-[#0B1422]/80 text-[#A0AEC0]"
+              className="social-icon-btn inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/12 bg-[#0B1114]/80 text-[#A0AEC0]"
             >
               <Github className="h-4 w-4 transition-transform duration-200" />
             </a>
@@ -47,7 +47,7 @@ export function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn profile"
-              className="social-icon-btn inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/12 bg-[#0B1422]/80 text-[#A0AEC0]"
+              className="social-icon-btn inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/12 bg-[#0B1114]/80 text-[#A0AEC0]"
             >
               <Linkedin className="h-4 w-4 transition-transform duration-200" />
             </a>
@@ -60,9 +60,9 @@ export function Footer() {
               type="button"
               onClick={scrollToTop}
               aria-label="Back to top"
-              className="social-icon-btn group inline-flex h-9 items-center gap-1.5 rounded-full border border-white/12 bg-[#0B1422]/80 px-3.5 font-mono text-xs text-[#A0AEC0]"
+              className="social-icon-btn group inline-flex h-9 items-center gap-1.5 rounded-full border border-white/12 bg-[#0B1114]/80 px-3.5 font-mono text-xs text-[#A0AEC0]"
             >
-              <ArrowUp className="h-3.5 w-3.5 text-[#B6FF00] transition-transform duration-250 group-hover:-translate-y-0.5" />
+              <ArrowUp className="h-3.5 w-3.5 text-[#00F5FF] transition-transform duration-250 group-hover:-translate-y-0.5" />
               Top
             </button>
           </Magnetic>
