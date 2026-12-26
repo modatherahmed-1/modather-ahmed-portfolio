@@ -8,7 +8,7 @@ import {
 
 /**
  * Pure ambient mouse-following spotlight illumination.
- * - Soft, wide, diffused blue radial light reflection illuminating the dark #02050B surface.
+ * - Soft, wide, diffused blue radial light reflection illuminating the dark #000000 surface.
  * - NO circular cursor dot, NO outlined ring, NO trail, NO custom cursor.
  * - Smoothly fades out when the cursor leaves the page.
  * - Automatically disabled on touch devices and prefers-reduced-motion.
@@ -86,7 +86,7 @@ export function CursorGlow() {
           className="h-full w-full"
           style={{
             background:
-              'radial-gradient(circle, rgba(168, 85, 247, 0.14) 0%, rgba(255, 46, 147, 0.06) 32%, rgba(168, 85, 247, 0.018) 56%, transparent 74%)',
+              'radial-gradient(circle, rgba(0, 245, 255, 0.14) 0%, rgba(0, 245, 255, 0.06) 32%, rgba(0, 245, 255, 0.018) 56%, transparent 74%)',
           }}
         />
       </motion.div>
