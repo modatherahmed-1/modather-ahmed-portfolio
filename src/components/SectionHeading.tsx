@@ -26,14 +26,14 @@ export function SectionHeading({
       className={isCenter ? 'mx-auto max-w-2xl text-center' : 'max-w-2xl'}
     >
       <div
-        className={`mb-4 inline-flex items-center gap-3 font-mono text-xs tracking-[0.2em] text-[#00F5FF] uppercase ${
+        className={`mb-4 inline-flex items-center gap-3 font-mono text-xs tracking-[0.2em] text-[#D4A017] uppercase ${
           isCenter ? 'justify-center' : ''
         }`}
       >
-        <span className="inline-flex h-6 items-center rounded-md border border-[#00F5FF]/35 bg-[#00F5FF]/10 px-2 font-semibold text-[#00F5FF]">
+        <span className="inline-flex h-6 items-center rounded-md border border-[#D4A017]/35 bg-[#D4A017]/10 px-2 font-semibold text-[#D4A017]">
           {index}
         </span>
-        <span className="h-px w-8 bg-[#00F5FF]/40" aria-hidden="true" />
+        <span className="h-px w-8 bg-[#D4A017]/40" aria-hidden="true" />
         <span>{eyebrow}</span>
       </div>
 
