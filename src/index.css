@@ -2,8 +2,8 @@
 
 @theme {
   --color-obsidian-950: #000000;
-  --color-obsidian-900: #080B0D;
-  --color-obsidian-850: #0B1114;
+  --color-obsidian-900: #080808;
+  --color-obsidian-850: #0A0A0A;
   --color-obsidian-800: #11181C;
   --color-accent: #00F5FF;
   --color-neon-pink: #00F5FF;
@@ -21,8 +21,8 @@
 :root {
   color-scheme: dark;
   --bg-primary: #000000;
-  --bg-secondary: #080B0D;
-  --bg-card: #0B1114;
+  --bg-secondary: #080808;
+  --bg-card: #0A0A0A;
   --bg-elevated: #11181C;
   --accent-blue: #00F5FF;
   --accent-blue-secondary: #00F5FF;
@@ -78,8 +78,8 @@ body {
 .glass-panel {
   background: linear-gradient(
     145deg,
-    rgba(11, 20, 34, 0.88) 0%,
-    rgba(7, 13, 24, 0.84) 100%
+    rgba(10, 10, 10, 0.88) 0%,
+    rgba(5, 5, 5, 0.84) 100%
   );
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
@@ -114,7 +114,7 @@ body {
 .tech-badge:hover {
   transform: translateY(-2px);
   border-color: rgba(0, 245, 255, 0.65);
-  background-color: rgba(16, 28, 45, 0.95);
+  background-color: rgba(18, 18, 18, 0.95);
   color: #ffffff;
   box-shadow: 0 8px 24px -10px rgba(0, 245, 255, 0.7);
 }
