@@ -11,7 +11,7 @@ export function BackgroundCanvas() {
         className="absolute inset-0"
         style={{
           background:
-            'radial-gradient(ellipse 70% 42% at 50% -12%, rgba(8, 123, 255, 0.09), transparent 62%), linear-gradient(180deg, #02050B 0%, #050911 50%, #02050B 100%)',
+            'radial-gradient(ellipse 70% 42% at 50% -12%, rgba(168, 85, 247, 0.09), transparent 62%), linear-gradient(180deg, #02050B 0%, #050911 50%, #02050B 100%)',
         }}
       />
 
@@ -39,7 +39,7 @@ export function BackgroundCanvas() {
           repeat: Infinity,
           ease: 'easeInOut',
         }}
-        className="absolute -top-32 right-[-12%] h-[520px] w-[520px] rounded-full bg-[#087BFF]/25 blur-[160px]"
+        className="absolute -top-32 right-[-12%] h-[520px] w-[520px] rounded-full bg-[#A855F7]/25 blur-[160px]"
       />
       <motion.div
         animate={{
@@ -52,7 +52,7 @@ export function BackgroundCanvas() {
           repeat: Infinity,
           ease: 'easeInOut',
         }}
-        className="absolute top-[44%] -left-[14%] h-[480px] w-[480px] rounded-full bg-[#087BFF]/22 blur-[165px]"
+        className="absolute top-[44%] -left-[14%] h-[480px] w-[480px] rounded-full bg-[#A855F7]/22 blur-[165px]"
       />
     </div>
   );

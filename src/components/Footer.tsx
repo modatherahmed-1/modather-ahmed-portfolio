@@ -62,7 +62,7 @@ export function Footer() {
               aria-label="Back to top"
               className="social-icon-btn group inline-flex h-9 items-center gap-1.5 rounded-full border border-white/12 bg-[#0B1422]/80 px-3.5 font-mono text-xs text-[#A0AEC0]"
             >
-              <ArrowUp className="h-3.5 w-3.5 text-[#52A9FF] transition-transform duration-250 group-hover:-translate-y-0.5" />
+              <ArrowUp className="h-3.5 w-3.5 text-[#B6FF00] transition-transform duration-250 group-hover:-translate-y-0.5" />
               Top
             </button>
           </Magnetic>

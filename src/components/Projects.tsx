@@ -38,7 +38,7 @@ export function Projects() {
                 {/* Top corner glow */}
                 <div
                   aria-hidden="true"
-                  className={`pointer-events-none absolute -top-28 h-64 w-64 rounded-full bg-[#168BFF]/15 blur-[90px] transition-opacity duration-500 group-hover:opacity-100 ${
+                  className={`pointer-events-none absolute -top-28 h-64 w-64 rounded-full bg-[#FF2E93]/15 blur-[90px] transition-opacity duration-500 group-hover:opacity-100 ${
                     isReversed ? '-left-20' : '-right-20'
                   }`}
                 />
@@ -66,24 +66,24 @@ export function Projects() {
                     <div>
                       {/* Meta row: Project Index & Status */}
                       <div className="flex flex-wrap items-center justify-between gap-3">
-                        <span className="font-mono text-xs font-semibold tracking-[0.22em] text-[#52A9FF] uppercase">
+                        <span className="font-mono text-xs font-semibold tracking-[0.22em] text-[#B6FF00] uppercase">
                           Project {project.index}
                         </span>
 
                         <span
                           className={`inline-flex items-center gap-2 rounded-full border px-3.5 py-1 font-mono text-xs font-medium ${
                             isCompleted
-                              ? 'border-[#168BFF]/45 bg-[#168BFF]/15 text-[#A5D4FF]'
-                              : 'border-[#52A9FF]/45 bg-[#0B1422] text-[#E2E8F0]'
+                              ? 'border-[#FF2E93]/45 bg-[#FF2E93]/15 text-[#A5D4FF]'
+                              : 'border-[#B6FF00]/45 bg-[#0B1422] text-[#E2E8F0]'
                           }`}
                         >
                           <span className="relative flex h-2 w-2">
                             {!isCompleted && (
-                              <span className="animate-pulse-ring absolute inline-flex h-full w-full rounded-full bg-[#087BFF]" />
+                              <span className="animate-pulse-ring absolute inline-flex h-full w-full rounded-full bg-[#A855F7]" />
                             )}
                             <span
                               className={`relative inline-flex h-2 w-2 rounded-full ${
-                                isCompleted ? 'bg-[#3BA1FF]' : 'bg-[#168BFF]'
+                                isCompleted ? 'bg-[#3BA1FF]' : 'bg-[#FF2E93]'
                               }`}
                             />
                           </span>
@@ -94,7 +94,7 @@ export function Projects() {
                       <h3 className="mt-4 font-display text-2xl font-bold tracking-tight text-white sm:text-3xl lg:text-4xl">
                         {project.name}
                       </h3>
-                      <p className="mt-1.5 font-mono text-xs text-[#7CC0FF] sm:text-sm">
+                      <p className="mt-1.5 font-mono text-xs text-[#FF8A3D] sm:text-sm">
                         {project.tagline}
                       </p>
 
@@ -113,7 +113,7 @@ export function Projects() {
                               key={feature}
                               className="flex items-start gap-2.5 text-sm text-[#E2E8F0] transition-transform duration-200 hover:translate-x-0.5 hover:text-white"
                             >
-                              <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#168BFF]" />
+                              <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#FF2E93]" />
                               <span>{feature}</span>
                             </li>
                           ))}
@@ -127,9 +127,9 @@ export function Projects() {
                         {project.techStack.map((tech) => (
                           <span
                             key={tech}
-                            className="tech-badge inline-flex items-center gap-1.5 rounded-lg border border-[#168BFF]/25 bg-[#02050B]/85 px-3 py-1.5 font-mono text-xs font-medium text-[#A5D4FF]"
+                            className="tech-badge inline-flex items-center gap-1.5 rounded-lg border border-[#FF2E93]/25 bg-[#02050B]/85 px-3 py-1.5 font-mono text-xs font-medium text-[#A5D4FF]"
                           >
-                            <TechIcon name={tech} className="h-3.5 w-3.5 shrink-0 text-[#52A9FF]" />
+                            <TechIcon name={tech} className="h-3.5 w-3.5 shrink-0 text-[#B6FF00]" />
                             {tech}
                           </span>
                         ))}
@@ -140,7 +140,7 @@ export function Projects() {
                           href={project.githubUrl}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="btn-shimmer group/btn inline-flex shrink-0 items-center justify-center gap-2 rounded-full border border-[#168BFF]/55 bg-[#087BFF] px-5 py-2.5 text-sm font-semibold text-white shadow-[0_10px_28px_-10px_rgba(22,139,255,0.8)] transition-all duration-300 hover:bg-[#168BFF] hover:shadow-[0_14px_34px_-8px_rgba(22,139,255,0.95)]"
+                          className="btn-shimmer group/btn inline-flex shrink-0 items-center justify-center gap-2 rounded-full border border-[#FF2E93]/55 bg-[#A855F7] px-5 py-2.5 text-sm font-semibold text-white shadow-[0_10px_28px_-10px_rgba(255,46,147,0.8)] transition-all duration-300 hover:bg-[#FF2E93] hover:shadow-[0_14px_34px_-8px_rgba(255,46,147,0.95)]"
                         >
                           <Github className="h-4 w-4 transition-transform duration-200 group-hover/btn:-rotate-6 group-hover/btn:scale-110" />
                           <span>View on GitHub</span>

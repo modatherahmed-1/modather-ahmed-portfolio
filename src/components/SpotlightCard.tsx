@@ -36,7 +36,7 @@ export function SpotlightCard({ children, className = '' }: SpotlightCardProps) 
         className="spotlight-layer pointer-events-none absolute inset-0 rounded-[inherit] transition-opacity duration-300"
         style={{
           opacity: isHovered ? 1 : 0,
-          background: `radial-gradient(460px circle at ${coords.x}px ${coords.y}px, rgba(8, 123, 255, 0.11), transparent 65%)`,
+          background: `radial-gradient(460px circle at ${coords.x}px ${coords.y}px, rgba(168, 85, 247, 0.11), transparent 65%)`,
         }}
       />
 
@@ -46,7 +46,7 @@ export function SpotlightCard({ children, className = '' }: SpotlightCardProps) 
         className="spotlight-layer pointer-events-none absolute inset-0 rounded-[inherit] p-px transition-opacity duration-300"
         style={{
           opacity: isHovered ? 1 : 0,
-          background: `radial-gradient(300px circle at ${coords.x}px ${coords.y}px, rgba(22, 139, 255, 0.68), transparent 60%)`,
+          background: `radial-gradient(300px circle at ${coords.x}px ${coords.y}px, rgba(255, 46, 147, 0.68), transparent 60%)`,
           WebkitMask:
             'linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)',
           WebkitMaskComposite: 'xor',
