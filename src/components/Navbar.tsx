@@ -1,4 +1,4 @@
-﻿import { useEffect, useRef, useState } from 'react';
+﻿import { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { Github, Menu, X } from 'lucide-react';
 import { NAV_ITEMS, PROFILE } from '../data/portfolio';
@@ -9,7 +9,6 @@ export function Navbar() {
   const [activeId, setActiveId] = useState<string>('home');
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
-  const scrollFrame = useRef<number | null>(null);
 
   useEffect(() => {
     const updateNavigation = () => {
@@ -59,65 +58,16 @@ export function Navbar() {
       const target = document.getElementById(id);
       if (!target) return;
 
-      // Keep the existing navbar offsets for desktop and mobile.
+      // Use the collapsed navbar height. Measuring the whole header here can
+      // include the mobile drawer's exit animation and stop the scroll too early.
       const headerOffset = window.innerWidth < 768 ? 76 : 100;
-      const destination = Math.max(
-        0,
-        target.getBoundingClientRect().top + window.scrollY - headerOffset,
-      );
-      const start = window.scrollY;
-      const distance = destination - start;
+      const targetTop =
+        target.getBoundingClientRect().top + window.scrollY - headerOffset;
 
-      if (scrollFrame.current !== null) {
-        cancelAnimationFrame(scrollFrame.current);
-        scrollFrame.current = null;
-      }
-
-      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        window.scrollTo(0, destination);
-        return;
-      }
-
-      const duration = 620;
-      const startTime = performance.now();
-
-      // Quick, confident start with a smooth deceleration and precise landing.
-      const easeOutQuart = (progress: number) => 1 - Math.pow(1 - progress, 4);
-
-      const cancelOnUserInput = () => {
-        if (scrollFrame.current !== null) {
-          cancelAnimationFrame(scrollFrame.current);
-          scrollFrame.current = null;
-        }
-        window.removeEventListener('wheel', cancelOnUserInput);
-        window.removeEventListener('touchstart', cancelOnUserInput);
-        window.removeEventListener('pointerdown', cancelOnUserInput);
-        window.removeEventListener('keydown', cancelOnUserInput);
-      };
-
-      window.addEventListener('wheel', cancelOnUserInput, { passive: true, once: true });
-      window.addEventListener('touchstart', cancelOnUserInput, { passive: true, once: true });
-      window.addEventListener('pointerdown', cancelOnUserInput, { once: true });
-      window.addEventListener('keydown', cancelOnUserInput, { once: true });
-
-      const animateScroll = (now: number) => {
-        const progress = Math.min((now - startTime) / duration, 1);
-        const easedProgress = easeOutQuart(progress);
-
-        window.scrollTo(0, start + distance * easedProgress);
-
-        if (progress < 1) {
-          scrollFrame.current = requestAnimationFrame(animateScroll);
-        } else {
-          scrollFrame.current = null;
-          window.removeEventListener('wheel', cancelOnUserInput);
-          window.removeEventListener('touchstart', cancelOnUserInput);
-          window.removeEventListener('pointerdown', cancelOnUserInput);
-          window.removeEventListener('keydown', cancelOnUserInput);
-        }
-      };
-
-      scrollFrame.current = requestAnimationFrame(animateScroll);
+      window.scrollTo({
+        top: Math.max(0, targetTop),
+        behavior: 'smooth',
+      });
     });
   };
 
