@@ -44,59 +44,59 @@ export function About() {
               transition={{ duration: 0.65, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
               className="glass-panel glass-panel-hover mt-10 overflow-hidden rounded-2xl"
             >
-              <div className="flex items-center justify-between border-b border-white/10 bg-[#02050B]/70 px-4 py-2.5">
+              <div className="flex items-center justify-between border-b border-white/10 bg-[#000000]/70 px-4 py-2.5">
                 <div className="flex items-center gap-2">
-                  <span className="h-2.5 w-2.5 rounded-full bg-[#FF2E93]/55" />
+                  <span className="h-2.5 w-2.5 rounded-full bg-[#00F5FF]/55" />
                   <span className="h-2.5 w-2.5 rounded-full bg-white/15" />
                   <span className="h-2.5 w-2.5 rounded-full bg-white/15" />
                   <span className="ml-2 font-mono text-xs text-[#A0AEC0]">
                     developer_profile.php
                   </span>
                 </div>
-                <span className="font-mono text-[10px] tracking-widest text-[#B6FF00] uppercase">
+                <span className="font-mono text-[10px] tracking-widest text-[#00F5FF] uppercase">
                   PHP 8.x
                 </span>
               </div>
               <pre className="overflow-x-auto p-5 font-mono text-xs leading-7 text-[#E2E8F0] sm:text-[13px]">
                 <code>
-                  <span className="text-[#B6FF00]">return</span> [
+                  <span className="text-[#00F5FF]">return</span> [
                   {'\n'}
                   {'  '}
-                  <span className="text-[#FF8A3D]">&apos;name&apos;</span>
+                  <span className="text-[#00F5FF]">&apos;name&apos;</span>
                   {'       => '}
                   <span className="text-white">&apos;Modather Ahmed&apos;</span>,
                   {'\n'}
                   {'  '}
-                  <span className="text-[#FF8A3D]">&apos;role&apos;</span>
+                  <span className="text-[#00F5FF]">&apos;role&apos;</span>
                   {'       => '}
                   <span className="text-white">
                     &apos;Junior Backend Developer&apos;
                   </span>
                   ,{'\n'}
                   {'  '}
-                  <span className="text-[#FF8A3D]">&apos;education&apos;</span>
+                  <span className="text-[#00F5FF]">&apos;education&apos;</span>
                   {'  => '}
                   <span className="text-white">
                     &apos;Menoufia University · CS (Year 2)&apos;
                   </span>
                   ,{'\n'}
                   {'  '}
-                  <span className="text-[#FF8A3D]">&apos;core_stack&apos;</span>
+                  <span className="text-[#00F5FF]">&apos;core_stack&apos;</span>
                   {' => ['}
-                  <span className="text-[#A9D5FF]">&apos;PHP&apos;</span>,{' '}
-                  <span className="text-[#A9D5FF]">&apos;Laravel&apos;</span>,{' '}
-                  <span className="text-[#A9D5FF]">&apos;MySQL&apos;</span>,{' '}
-                  <span className="text-[#A9D5FF]">&apos;Sanctum&apos;</span>],
+                  <span className="text-[#D1D5DB]">&apos;PHP&apos;</span>,{' '}
+                  <span className="text-[#D1D5DB]">&apos;Laravel&apos;</span>,{' '}
+                  <span className="text-[#D1D5DB]">&apos;MySQL&apos;</span>,{' '}
+                  <span className="text-[#D1D5DB]">&apos;Sanctum&apos;</span>],
                   {'\n'}
                   {'  '}
-                  <span className="text-[#FF8A3D]">&apos;location&apos;</span>
+                  <span className="text-[#00F5FF]">&apos;location&apos;</span>
                   {'   => '}
                   <span className="text-white">&apos;Menoufia, Egypt&apos;</span>,
                   {'\n'}
                   {'  '}
-                  <span className="text-[#FF8A3D]">&apos;seeking&apos;</span>
+                  <span className="text-[#00F5FF]">&apos;seeking&apos;</span>
                   {'    => '}
-                  <span className="text-[#B6FF00]">
+                  <span className="text-[#00F5FF]">
                     &apos;Backend Internship / Junior Role&apos;
                   </span>
                   ,{'\n'}
@@ -124,7 +124,7 @@ export function About() {
                 >
                   <SpotlightCard className="group p-6 transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] hover:-translate-y-1.5">
                     <div className="flex items-start gap-4">
-                      <div className="icon-tile flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-[#FF2E93]/35 bg-[#FF2E93]/12 text-[#B6FF00] shadow-[0_8px_24px_-12px_rgba(255,46,147,0.8)]">
+                      <div className="icon-tile flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-[#00F5FF]/35 bg-[#00F5FF]/12 text-[#00F5FF] shadow-[0_8px_24px_-12px_rgba(0, 245, 255,0.8)]">
                         <Icon className="h-5 w-5 transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-3" />
                       </div>
                       <div className="min-w-0 flex-1">
@@ -132,11 +132,11 @@ export function About() {
                           <h3 className="font-display text-lg font-semibold text-white">
                             {card.title}
                           </h3>
-                          <span className="font-mono text-[11px] text-[#B6FF00]/80">
+                          <span className="font-mono text-[11px] text-[#00F5FF]/80">
                             0{index + 1}
                           </span>
                         </div>
-                        <p className="mt-1 font-mono text-xs text-[#FF8A3D]">
+                        <p className="mt-1 font-mono text-xs text-[#00F5FF]">
                           {card.subtitle}
                         </p>
                         <p className="mt-3 text-sm leading-relaxed text-[#A0AEC0]">
