@@ -17,12 +17,12 @@ export function Skills() {
   return (
     <section
       id="skills"
-      className="relative scroll-mt-24 border-y border-white/[0.06] bg-[#070D18]/55 py-24 sm:py-32"
+      className="relative scroll-mt-24 border-y border-white/[0.06] bg-[#080B0D]/55 py-24 sm:py-32"
     >
       {/* Subtle section accent */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute top-0 left-1/2 h-px w-2/3 -translate-x-1/2 bg-gradient-to-r from-transparent via-[#FF2E93]/50 to-transparent"
+        className="pointer-events-none absolute top-0 left-1/2 h-px w-2/3 -translate-x-1/2 bg-gradient-to-r from-transparent via-[#00F5FF]/50 to-transparent"
       />
 
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
@@ -38,9 +38,9 @@ export function Skills() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.55 }}
-            className="hidden items-center gap-2 rounded-full border border-[#FF2E93]/30 bg-[#02050B]/80 px-4 py-2 font-mono text-xs text-[#A0AEC0] transition-all duration-300 hover:border-[#FF2E93]/60 hover:text-white lg:inline-flex"
+            className="hidden items-center gap-2 rounded-full border border-[#00F5FF]/30 bg-[#000000]/80 px-4 py-2 font-mono text-xs text-[#A0AEC0] transition-all duration-300 hover:border-[#00F5FF]/60 hover:text-white lg:inline-flex"
           >
-            <span className="h-2 w-2 rounded-full bg-[#A855F7]" />
+            <span className="h-2 w-2 rounded-full bg-[#00F5FF]" />
             5 Core Categories · Practical Stack
           </motion.div>
         </div>
@@ -70,11 +70,11 @@ export function Skills() {
                     {/* Header */}
                     <div className="flex items-start justify-between gap-3">
                       <div className="flex items-center gap-3.5">
-                        <div className="icon-tile flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-[#FF2E93]/40 bg-gradient-to-br from-[#A855F7]/18 to-[#101C2D] text-[#B6FF00] shadow-[0_10px_28px_-12px_rgba(255,46,147,0.8)]">
+                        <div className="icon-tile flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-[#00F5FF]/40 bg-gradient-to-br from-[#00F5FF]/18 to-[#11181C] text-[#00F5FF] shadow-[0_10px_28px_-12px_rgba(0, 245, 255,0.8)]">
                           <Icon className="h-5 w-5 transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-3" />
                         </div>
                         <div className="min-w-0">
-                          <p className="font-mono text-[10px] tracking-[0.18em] text-[#B6FF00] sm:text-[11px]">
+                          <p className="font-mono text-[10px] tracking-[0.18em] text-[#00F5FF] sm:text-[11px]">
                             {category.code}
                           </p>
                           <h3 className="mt-1 font-display text-lg font-bold tracking-wide text-white sm:text-xl">
@@ -82,7 +82,7 @@ export function Skills() {
                           </h3>
                         </div>
                       </div>
-                      <span className="shrink-0 rounded-lg border border-white/10 bg-[#02050B]/75 px-2 py-1 font-mono text-[10px] text-[#A0AEC0] transition-colors duration-300 group-hover:border-[#FF2E93]/40 group-hover:text-[#E2E8F0]">
+                      <span className="shrink-0 rounded-lg border border-white/10 bg-[#000000]/75 px-2 py-1 font-mono text-[10px] text-[#A0AEC0] transition-colors duration-300 group-hover:border-[#00F5FF]/40 group-hover:text-[#E2E8F0]">
                         0{category.skills.length}
                       </span>
                     </div>
@@ -103,11 +103,11 @@ export function Skills() {
                             duration: 0.35,
                             delay: idx * 0.05 + skillIdx * 0.035,
                           }}
-                          className="tech-badge inline-flex items-center gap-2 rounded-xl border border-white/12 bg-[#02050B]/85 px-3 py-2 text-xs font-medium text-[#EDF2F7] sm:text-sm"
+                          className="tech-badge inline-flex items-center gap-2 rounded-xl border border-white/12 bg-[#000000]/85 px-3 py-2 text-xs font-medium text-[#EDF2F7] sm:text-sm"
                         >
                           <TechIcon
                             name={skill}
-                            className="h-4 w-4 shrink-0 text-[#B6FF00] transition-transform duration-250 group-hover/badge:scale-110"
+                            className="h-4 w-4 shrink-0 text-[#00F5FF] transition-transform duration-250 group-hover/badge:scale-110"
                           />
                           <span>{skill}</span>
                         </motion.li>
