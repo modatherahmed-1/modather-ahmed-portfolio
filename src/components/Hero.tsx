@@ -27,28 +27,7 @@ const fadeUp = {
 };
 
 export function Hero() {
-  const downloadCv = async () => {
-    const response = await fetch('/Modather_Ahmed_CV.pdf.b64');
-    if (!response.ok) return;
 
-    const base64 = (await response.text()).trim();
-    const binary = atob(base64);
-    const bytes = new Uint8Array(binary.length);
-
-    for (let index = 0; index < binary.length; index += 1) {
-      bytes[index] = binary.charCodeAt(index);
-    }
-
-    const pdf = new Blob([bytes], { type: 'application/pdf' });
-    const url = URL.createObjectURL(pdf);
-    const link = document.createElement('a');
-    link.href = url;
-    link.download = 'Modather_Ahmed_CV.pdf';
-    document.body.appendChild(link);
-    link.click();
-    link.remove();
-    URL.revokeObjectURL(url);
-  };
 
   const scrollToSection = (id: string) => {
     const el = document.getElementById(id);
@@ -183,14 +162,14 @@ export function Hero() {
               </Magnetic>
 
               <Magnetic strength={0.2}>
-                <button
-                  type="button"
-                  onClick={downloadCv}
+                <a
+                  href="/Modather_Ahmed_CV.pdf"
+                  download="Modather_Ahmed_CV.pdf"
                   className="group inline-flex items-center gap-2.5 rounded-full border border-[#168BFF]/40 bg-[#168BFF]/10 px-7 py-3.5 text-sm font-semibold text-[#DCEEFF] backdrop-blur-md transition-all duration-300 hover:border-[#168BFF]/75 hover:bg-[#168BFF]/20 hover:text-white hover:shadow-[0_14px_32px_-16px_rgba(22,139,255,0.85)]"
                 >
                   <Download className="h-4 w-4 text-[#52A9FF] transition-transform duration-300 group-hover:translate-y-0.5" />
                   Download CV
-                </button>
+                </a>
               </Magnetic>
 
               <Magnetic strength={0.2}>
