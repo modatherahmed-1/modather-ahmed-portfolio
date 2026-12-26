@@ -86,7 +86,7 @@ export function CursorGlow() {
           className="h-full w-full"
           style={{
             background:
-              'radial-gradient(circle, rgba(0, 245, 255, 0.14) 0%, rgba(0, 245, 255, 0.06) 32%, rgba(0, 245, 255, 0.018) 56%, transparent 74%)',
+              'radial-gradient(circle, rgba(212, 160, 23, 0.14) 0%, rgba(212, 160, 23, 0.06) 32%, rgba(212, 160, 23, 0.018) 56%, transparent 74%)',
           }}
         />
       </motion.div>
