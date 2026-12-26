@@ -40,11 +40,11 @@ export function Contact() {
           viewport={{ once: true, amount: 0.25 }}
           transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
         >
-          <SpotlightCard className="relative rounded-[2rem] border-[#FF2E93]/30 p-8 sm:p-12 lg:p-16">
+          <SpotlightCard className="relative rounded-[2rem] border-[#00F5FF]/30 p-8 sm:p-12 lg:p-16">
           {/* Ambient blue backlight */}
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute -top-24 left-1/2 h-72 w-[520px] -translate-x-1/2 rounded-full bg-[#FF2E93]/22 blur-[110px]"
+            className="pointer-events-none absolute -top-24 left-1/2 h-72 w-[520px] -translate-x-1/2 rounded-full bg-[#00F5FF]/22 blur-[110px]"
           />
           <div
             aria-hidden="true"
@@ -61,11 +61,11 @@ export function Contact() {
             />
 
             {/* Direct email display + copy button */}
-            <div className="mt-10 flex flex-wrap items-center justify-center gap-3 rounded-2xl border border-white/12 bg-[#02050B]/85 px-5 py-3.5 backdrop-blur-md transition-all duration-300 hover:border-[#FF2E93]/55 hover:shadow-[0_12px_32px_-16px_rgba(255,46,147,0.85)]">
-              <Mail className="h-4 w-4 text-[#FF2E93]" />
+            <div className="mt-10 flex flex-wrap items-center justify-center gap-3 rounded-2xl border border-white/12 bg-[#000000]/85 px-5 py-3.5 backdrop-blur-md transition-all duration-300 hover:border-[#00F5FF]/55 hover:shadow-[0_12px_32px_-16px_rgba(0, 245, 255,0.85)]">
+              <Mail className="h-4 w-4 text-[#00F5FF]" />
               <a
                 href={`mailto:${PROFILE.email}`}
-                className="link-underline font-mono text-sm font-medium text-white transition-colors hover:text-[#FF8A3D] sm:text-base"
+                className="link-underline font-mono text-sm font-medium text-white transition-colors hover:text-[#00F5FF] sm:text-base"
               >
                 {PROFILE.email}
               </a>
@@ -73,12 +73,12 @@ export function Contact() {
                 type="button"
                 onClick={handleCopyEmail}
                 aria-label="Copy email address"
-                className="inline-flex items-center gap-1.5 rounded-lg border border-white/12 bg-[#0B1422] px-2.5 py-1.5 font-mono text-[11px] font-medium text-[#A0AEC0] transition-all duration-250 hover:scale-[1.03] hover:border-[#FF2E93]/55 hover:bg-[#FF2E93]/15 hover:text-white"
+                className="inline-flex items-center gap-1.5 rounded-lg border border-white/12 bg-[#0B1114] px-2.5 py-1.5 font-mono text-[11px] font-medium text-[#A0AEC0] transition-all duration-250 hover:scale-[1.03] hover:border-[#00F5FF]/55 hover:bg-[#00F5FF]/15 hover:text-white"
               >
                 {copied ? (
                   <>
-                    <Check className="h-3.5 w-3.5 text-[#B6FF00]" />
-                    <span className="text-[#FF8A3D]">Copied</span>
+                    <Check className="h-3.5 w-3.5 text-[#00F5FF]" />
+                    <span className="text-[#00F5FF]">Copied</span>
                   </>
                 ) : (
                   <>
@@ -94,7 +94,7 @@ export function Contact() {
               <Magnetic strength={0.2}>
                 <a
                   href={`mailto:${PROFILE.email}`}
-                  className="btn-shimmer group inline-flex items-center gap-2.5 rounded-full bg-[#A855F7] px-7 py-3.5 text-sm font-semibold text-white shadow-[0_14px_34px_-12px_rgba(255,46,147,0.85)] transition-all duration-300 hover:bg-[#FF2E93] hover:shadow-[0_18px_40px_-10px_rgba(255,46,147,0.95)]"
+                  className="btn-shimmer group inline-flex items-center gap-2.5 rounded-full bg-[#00F5FF] px-7 py-3.5 text-sm font-semibold text-white shadow-[0_14px_34px_-12px_rgba(0, 245, 255,0.85)] transition-all duration-300 hover:bg-[#00F5FF] hover:shadow-[0_18px_40px_-10px_rgba(0, 245, 255,0.95)]"
                 >
                   <Mail className="h-4 w-4 transition-transform duration-250 group-hover:scale-110" />
                   Email Me
@@ -107,9 +107,9 @@ export function Contact() {
                   href={PROFILE.linkedinUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group inline-flex items-center gap-2.5 rounded-full border border-white/18 bg-[#0B1422]/85 px-7 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:border-[#FF2E93]/65 hover:bg-[#FF2E93]/15 hover:shadow-[0_14px_32px_-16px_rgba(255,46,147,0.85)]"
+                  className="group inline-flex items-center gap-2.5 rounded-full border border-white/18 bg-[#0B1114]/85 px-7 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:border-[#00F5FF]/65 hover:bg-[#00F5FF]/15 hover:shadow-[0_14px_32px_-16px_rgba(0, 245, 255,0.85)]"
                 >
-                  <Linkedin className="h-4 w-4 text-[#B6FF00] transition-transform duration-250 group-hover:scale-110" />
+                  <Linkedin className="h-4 w-4 text-[#00F5FF] transition-transform duration-250 group-hover:scale-110" />
                   LinkedIn
                 </a>
               </Magnetic>
@@ -119,9 +119,9 @@ export function Contact() {
                   href={PROFILE.githubUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group inline-flex items-center gap-2.5 rounded-full border border-white/18 bg-[#0B1422]/85 px-7 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:border-[#FF2E93]/65 hover:bg-[#FF2E93]/15 hover:shadow-[0_14px_32px_-16px_rgba(255,46,147,0.85)]"
+                  className="group inline-flex items-center gap-2.5 rounded-full border border-white/18 bg-[#0B1114]/85 px-7 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:border-[#00F5FF]/65 hover:bg-[#00F5FF]/15 hover:shadow-[0_14px_32px_-16px_rgba(0, 245, 255,0.85)]"
                 >
-                  <Github className="h-4 w-4 text-[#B6FF00] transition-transform duration-250 group-hover:scale-110 group-hover:-rotate-6" />
+                  <Github className="h-4 w-4 text-[#00F5FF] transition-transform duration-250 group-hover:scale-110 group-hover:-rotate-6" />
                   GitHub
                 </a>
               </Magnetic>
@@ -130,10 +130,10 @@ export function Contact() {
             {/* Subtle location & availability footer */}
             <div className="mt-10 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 border-t border-white/10 pt-6 font-mono text-xs text-[#A0AEC0]">
               <span className="inline-flex items-center gap-1.5 transition-colors hover:text-white">
-                <MapPin className="h-3.5 w-3.5 text-[#FF2E93]" />
+                <MapPin className="h-3.5 w-3.5 text-[#00F5FF]" />
                 {PROFILE.location}
               </span>
-              <span className="hidden h-1 w-1 rounded-full bg-[#FF2E93]/60 sm:inline-block" />
+              <span className="hidden h-1 w-1 rounded-full bg-[#00F5FF]/60 sm:inline-block" />
               <span>Open to Backend Internship &amp; Junior Opportunities</span>
             </div>
           </div>
