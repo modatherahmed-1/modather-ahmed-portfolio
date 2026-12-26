@@ -52,6 +52,7 @@ export const PROFILE = {
   field: 'Computer Science',
   level: 'Second Year Student',
   email: 'modatherahmed400@gmail.com',
+  phone: '01556375853',
   githubUrl: 'https://github.com/modatherahmed-1',
   linkedinUrl: 'https://www.linkedin.com/in/modather-ahmed-6788b4413/',
   heroDescription:
