@@ -50,10 +50,10 @@ export function CurrentFocus() {
                   <div className="flex h-full flex-col justify-between">
                     <div>
                       <div className="flex items-center justify-between">
-                        <div className="icon-tile flex h-11 w-11 items-center justify-center rounded-xl border border-[#00F5FF]/35 bg-[#00F5FF]/12 text-[#00F5FF]">
+                        <div className="icon-tile flex h-11 w-11 items-center justify-center rounded-xl border border-[#D4A017]/35 bg-[#D4A017]/12 text-[#D4A017]">
                           <Icon className="h-5 w-5 transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-3" />
                         </div>
-                        <span className="font-mono text-xs font-semibold text-[#00F5FF]/75 transition-colors group-hover:text-[#00F5FF]">
+                        <span className="font-mono text-xs font-semibold text-[#D4A017]/75 transition-colors group-hover:text-[#D4A017]">
                           {item.index}
                         </span>
                       </div>
@@ -68,7 +68,7 @@ export function CurrentFocus() {
 
                     <div
                       aria-hidden="true"
-                      className="mt-6 h-px w-10 bg-gradient-to-r from-[#00F5FF] to-transparent transition-all duration-300 group-hover:w-full"
+                      className="mt-6 h-px w-10 bg-gradient-to-r from-[#D4A017] to-transparent transition-all duration-300 group-hover:w-full"
                     />
                   </div>
                 </SpotlightCard>
