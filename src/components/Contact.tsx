@@ -8,6 +8,7 @@ import {
   Linkedin,
   Mail,
   MapPin,
+  Phone,
 } from 'lucide-react';
 import { PROFILE } from '../data/portfolio';
 import { Magnetic } from './Magnetic';
@@ -88,6 +89,16 @@ export function Contact() {
                 )}
               </button>
             </div>
+
+            {/* Direct phone contact */}
+            <a
+              href={`tel:${PROFILE.phone}`}
+              className="mt-4 inline-flex items-center justify-center gap-3 rounded-2xl border border-white/12 bg-[#000000]/85 px-5 py-3.5 font-mono text-sm font-medium text-white backdrop-blur-md transition-all duration-300 hover:border-[#D4A017]/55 hover:text-[#D4A017] sm:text-base"
+              aria-label={`Call ${PROFILE.phone}`}
+            >
+              <Phone className="h-4 w-4 text-[#D4A017]" />
+              {PROFILE.phone}
+            </a>
 
             {/* Action buttons */}
             <div className="mt-9 flex flex-wrap items-center justify-center gap-4">
