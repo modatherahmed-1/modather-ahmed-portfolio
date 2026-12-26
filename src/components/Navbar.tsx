@@ -118,7 +118,7 @@ export function Navbar() {
                   <motion.span
                     layoutId="activeNavPill"
                     transition={{ type: 'spring', stiffness: 380, damping: 32 }}
-                    className="absolute inset-0 -z-10 rounded-full border border-[#00F5FF]/45 bg-[#00F5FF]/20 shadow-[0_0_20px_-4px_rgba(0, 245, 255,0.6)]"
+                    className="absolute inset-0 -z-10 rounded-full border border-[#D4A017]/45 bg-[#D4A017]/20 shadow-[0_0_20px_-4px_rgba(212, 160, 23,0.6)]"
                   />
                 )}
                 {item.label}
@@ -147,7 +147,7 @@ export function Navbar() {
                 e.preventDefault();
                 handleNavClick('contact');
               }}
-              className="btn-shimmer inline-flex items-center gap-2 rounded-full bg-[#00F5FF] px-4 py-2 text-sm font-semibold text-white shadow-[0_8px_24px_-8px_rgba(0, 245, 255,0.75)] transition-all duration-300 hover:bg-[#00F5FF] hover:shadow-[0_14px_30px_-6px_rgba(0, 245, 255,0.9)]"
+              className="btn-shimmer inline-flex items-center gap-2 rounded-full bg-[#D4A017] px-4 py-2 text-sm font-semibold text-white shadow-[0_8px_24px_-8px_rgba(212, 160, 23,0.75)] transition-all duration-300 hover:bg-[#D4A017] hover:shadow-[0_14px_30px_-6px_rgba(212, 160, 23,0.9)]"
             >
               Connect
             </a>
@@ -161,7 +161,7 @@ export function Navbar() {
           aria-expanded={mobileOpen}
           aria-controls="mobile-nav"
           aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
-          className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-white/12 bg-[#0B0B0B]/80 text-white backdrop-blur-md transition-colors hover:border-[#00F5FF]/50 md:hidden"
+          className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-white/12 bg-[#0B0B0B]/80 text-white backdrop-blur-md transition-colors hover:border-[#D4A017]/50 md:hidden"
         >
           {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
         </button>
@@ -192,13 +192,13 @@ export function Navbar() {
                     }}
                     className={`flex items-center justify-between rounded-xl px-4 py-3 text-sm font-medium transition-colors ${
                       isActive
-                        ? 'border border-[#00F5FF]/40 bg-[#00F5FF]/15 text-white'
+                        ? 'border border-[#D4A017]/40 bg-[#D4A017]/15 text-white'
                         : 'text-[#A0AEC0] hover:bg-white/5 hover:text-white'
                     }`}
                   >
                     <span>{item.label}</span>
                     {isActive && (
-                      <span className="h-1.5 w-1.5 rounded-full bg-[#00F5FF]" />
+                      <span className="h-1.5 w-1.5 rounded-full bg-[#D4A017]" />
                     )}
                   </a>
                 );
@@ -209,7 +209,7 @@ export function Navbar() {
                   href={PROFILE.githubUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl border border-white/15 bg-[#0B0B0B] px-4 py-2.5 text-sm font-medium text-white transition-colors hover:border-[#00F5FF]/55"
+                  className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl border border-white/15 bg-[#0B0B0B] px-4 py-2.5 text-sm font-medium text-white transition-colors hover:border-[#D4A017]/55"
                 >
                   <Github className="h-4 w-4" />
                   GitHub
@@ -220,7 +220,7 @@ export function Navbar() {
                     e.preventDefault();
                     handleNavClick('contact');
                   }}
-                  className="inline-flex flex-1 items-center justify-center rounded-xl bg-[#00F5FF] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#00F5FF]"
+                  className="inline-flex flex-1 items-center justify-center rounded-xl bg-[#D4A017] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#D4A017]"
                 >
                   Contact Me
                 </a>
